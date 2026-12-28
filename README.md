@@ -1,4 +1,3 @@
-@'
 # Production RAG Service
 
 A document-based Retrieval-Augmented Generation application built with FastAPI, ChromaDB, ONNX MiniLM embeddings, and the Groq API.
@@ -58,4 +57,3 @@ See EVAL.md for results and DESIGN.md for architecture.
 
 ## Limitations
 This is a portfolio prototype, not a fully hardened production deployment. Authentication, per-user isolation, OCR, comprehensive file-content validation, and deployment-level request limits are not implemented. Evaluation results are based on a small automated dataset and do not establish human-judged answer quality.
-'@ | Set-Content -Encoding utf8 .\README.md
